@@ -1,0 +1,13 @@
+Ejercicio 1: Organizador de archivos
+1.- Crear una carpeta llamada practica_archivos.
+2.- Dentro de esa carpeta, crear un archivo llamado notas.txt.
+3.- Escribir dentro del archivo 3 líneas, por ejemplo:
+    Python
+    Archivos
+    Directorios
+4.- Abrir el archivo en modo lectura y mostrar su contenido.
+5.- Copiar notas.txt y crear una copia llamada notas_copia.txt.
+6.- Crear una carpeta llamada respaldo.
+7.- Mover notas_copia.txt dentro de la carpeta respaldo.
+8.- Eliminar el archivo original notas.txt.
+9.- Mostrar en consola qué archivos quedaron dentro de practica_archivos.
